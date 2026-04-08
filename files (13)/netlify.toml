@@ -1,0 +1,12 @@
+[build]
+  # No build step needed — single HTML file
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+
+# Redirect the AI endpoint to the serverless function
+[[redirects]]
+  from = "/api/ai-chat"
+  to = "/.netlify/functions/ai-chat"
+  status = 200
